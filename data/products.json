@@ -1,0 +1,76 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Premium Laptop",
+      "description": "High-performance laptop with 16GB RAM, 512GB SSD, Intel i7 processor. Perfect for work and gaming.",
+      "price": 1299.99,
+      "currency": "USD",
+      "stock": "In Stock",
+      "keywords": ["laptop", "computer", "notebook", "pc", "i7", "gaming"]
+    },
+    {
+      "id": "2",
+      "name": "Wireless Headphones",
+      "description": "Noise-cancelling Bluetooth headphones with 30-hour battery life. Premium sound quality.",
+      "price": 199.99,
+      "currency": "USD",
+      "stock": "In Stock",
+      "keywords": ["headphones", "earphones", "audio", "bluetooth", "wireless", "noise cancelling"]
+    },
+    {
+      "id": "3",
+      "name": "Smartphone Pro",
+      "description": "Latest smartphone with 128GB storage, 5G support, triple camera system, and OLED display.",
+      "price": 899.99,
+      "currency": "USD",
+      "stock": "In Stock",
+      "keywords": ["phone", "smartphone", "mobile", "5g", "camera", "android", "iphone"]
+    },
+    {
+      "id": "4",
+      "name": "4K Monitor",
+      "description": "27-inch 4K UHD monitor with HDR support, 144Hz refresh rate. Ideal for productivity and gaming.",
+      "price": 449.99,
+      "currency": "USD",
+      "stock": "Limited Stock",
+      "keywords": ["monitor", "screen", "display", "4k", "gaming monitor", "uhd"]
+    },
+    {
+      "id": "5",
+      "name": "Mechanical Keyboard",
+      "description": "RGB mechanical keyboard with blue switches. Customizable lighting and programmable keys.",
+      "price": 129.99,
+      "currency": "USD",
+      "stock": "In Stock",
+      "keywords": ["keyboard", "mechanical", "rgb", "gaming keyboard", "typing"]
+    },
+    {
+      "id": "6",
+      "name": "Wireless Mouse",
+      "description": "Ergonomic wireless mouse with adjustable DPI up to 16000. Rechargeable battery.",
+      "price": 59.99,
+      "currency": "USD",
+      "stock": "In Stock",
+      "keywords": ["mouse", "wireless mouse", "gaming mouse", "ergonomic", "pointer"]
+    },
+    {
+      "id": "7",
+      "name": "USB-C Hub",
+      "description": "7-in-1 USB-C hub with HDMI, USB 3.0 ports, SD card reader, and ethernet port.",
+      "price": 49.99,
+      "currency": "USD",
+      "stock": "In Stock",
+      "keywords": ["usb", "hub", "adapter", "usb-c", "hdmi", "dongle"]
+    },
+    {
+      "id": "8",
+      "name": "External SSD 1TB",
+      "description": "Portable solid-state drive with 1TB storage. Fast data transfer speeds up to 1000MB/s.",
+      "price": 159.99,
+      "currency": "USD",
+      "stock": "In Stock",
+      "keywords": ["ssd", "storage", "hard drive", "external drive", "backup", "portable"]
+    }
+  ]
+}
